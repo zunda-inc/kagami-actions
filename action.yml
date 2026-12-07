@@ -43,33 +43,33 @@ runs:
           const versions = {
             aarch64_apple_darwin: {
               filename: 'kagami-aarch64-apple-darwin',
-              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.0/kagami-0.4.0-aarch64-apple-darwin',
-              sha256: '0159ece9382f8b61e5f707dcaa640b4d9c33b4dcf7d90a0ecb5840fc8d0a4df9',
+              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.2/kagami-0.4.2-aarch64-apple-darwin',
+              sha256: '624e999defaf2ca07dc114b9d9eda3210e6bb62d87873796f0994e38f74574c0',
             },
             x86_64_apple_darwin: {
               filename: 'kagami-x86_64-apple-darwin',
-              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.0/kagami-0.4.0-x86_64-apple-darwin',
-              sha256: '35eeb664fe62308f19eb1a47cb8d11218da3aca44550881bb65749e39649fea2',
+              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.2/kagami-0.4.2-x86_64-apple-darwin',
+              sha256: '3dc57d76fff07a5044921f883eab1df7e4415f8059390034d5138ce385c4e3cc',
             },
             aarch64_unknown_linux_gnu: {
               filename: 'kagami-aarch64-unknown-linux-gnu',
-              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.0/kagami-0.4.0-aarch64-unknown-linux-gnu',
-              sha256: '9b2fe43bdf8e642a2e41daae6b5ef16b1c120fba33b1a851134ff1e713868ab1',
+              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.2/kagami-0.4.2-aarch64-unknown-linux-gnu',
+              sha256: '1309556577ffeff7d197f9161d841cddb63e652f305f8c858dd7974fe90fa751',
             },
             x86_64_unknown_linux_gnu: {
               filename: 'kagami-x86_64-unknown-linux-gnu',
-              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.0/kagami-0.4.0-x86_64-unknown-linux-gnu',
-              sha256: '14e31052e27a6eeb0ec15e11d6911d9966f9fafb7d2ebfa67ccfd4c565cce33b',
+              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.2/kagami-0.4.2-x86_64-unknown-linux-gnu',
+              sha256: 'f45871e2cce46df35ff3e4aac5bc2b3d6eec274865f4f264137ff30d2e7aca0c',
             },
             aarch64_pc_windows_msvc: {
               filename: 'kagami-aarch64-pc-windows-msvc.exe',
-              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.0/kagami-0.4.0-aarch64-pc-windows-msvc.exe',
-              sha256: '91e89b0dc6746cf4e3bfea9cb3af192216d06f6d897081efd7482392a94b1fb4',
+              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.2/kagami-0.4.2-aarch64-pc-windows-msvc.exe',
+              sha256: '2de7c865c764226077a9901066c69fd7a2faedf89dd0747ffb96c5656685c733',
             },
             x86_64_pc_windows_msvc: {
               filename: 'kagami-x86_64-pc-windows-msvc.exe',
-              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.0/kagami-0.4.0-x86_64-pc-windows-msvc.exe',
-              sha256: 'de93b3b9bf470604d5e5900e88c0553209d3f0d7641441bd61e1f9bc623080a2',
+              url: 'https://github.com/zunda-inc/kagami/releases/download/0.4.2/kagami-0.4.2-x86_64-pc-windows-msvc.exe',
+              sha256: '7b69482bc60780305b53031aef7a731097cd30328a80bed3d31eff653b188832',
             },
           }
           
